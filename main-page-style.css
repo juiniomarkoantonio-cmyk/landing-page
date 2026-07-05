@@ -5,6 +5,10 @@ body{
     padding: 0;
     display: flex;
     flex-direction: column;
+    p{
+        font-family: Merriweather;
+        font-size: 25px;
+    }
 }
 header{
     background-color: #1f7a34;
@@ -58,14 +62,11 @@ h1{
     h1{
         font-size: 70px;
     }
-    p{
-        font-family: Merriweather;
-        font-size: 25px;
-    }
 }
 .section.two{
     background-color: #d9e7a6;
     padding: 50px 100px;
+    gap: 20px;
     display: flex;
     text-align: center;
     flex-direction: column;
@@ -74,16 +75,63 @@ h1{
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 10px;
+    gap: 20px;
     img{
         border-radius: 25px;
         border-style: solid;
-        width: 400px;
-        height: 400px;
+        width: 300px;
+        height: 300px;
     }
 }
 .cards{
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
+    width: 300px;
+}
+.section.three{
+    display: flex;
+    justify-content: center;
+    padding: 100px;
+    background-color: #a3c052 ;
+}
+.quote-container{
+    blockquote{
+        text-align: center;
+        font-size: 80px;
+        font-family: Merriweather;
+    }
+    h1{
+        text-align: right;
+    }
+}
+.section.four{
+    background-color:#d9e7a6 ;
+    padding:100px 200px;
+    #contact-container{
+        display: flex;
+        background-color: #1f7a34 ;
+        padding: 40px 50px;
+        border-radius: 10px;
+        justify-content: center;
+        align-items: center;
+        color:#d9e7a6;
+        gap: 200px;
+    }
+    button{
+      background-color: #d9e7a6 ;
+        padding: 20px 50px;
+        font-family: "Archivo Black";
+        font-size: large;
+        border-radius: 10px;
+        width: auto;
+        border: solid;
+        height: 50px;
+    }
+}
+footer{
+    background-color: #1f7a34;
+    padding: 20px 100px;
+    text-align: center;
+    color: #d9e7a6;
 }
